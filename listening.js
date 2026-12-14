@@ -4,6 +4,7 @@ const api_url = `https://api.lanyard.rest/v1/users/${discord_id}`;
 const albumArt = document.querySelector("#album-art");
 const songEl = document.querySelector("#song");
 const artistEl = document.querySelector("#artist");
+const nowPlayingLabel = document.querySelector("#now-platying-label");
 
 async function updateNowPlaying() {
     try{
@@ -16,10 +17,12 @@ async function updateNowPlaying() {
             artistEl.textContent = data.spotify.artist;
             albumArt.src = data.spotify.album_art_url;
             albumArt.style.display = "block";
+            nowPlayingLabel.style.display = "block";
         } else {
             songEl.textContent = "Not listening to Spotify";
             artistEl.textContent = "";
             albumArt.style.display = "none";
+            nowPlayingLabel.style.display = "none";
         }
     } catch (error) {
         console.error("Couldn't load Spotify data:", error);
