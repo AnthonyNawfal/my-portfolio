@@ -3,7 +3,7 @@
 .body {
     
     text-align: center;
-    background-color: #bbf7d0;
+    background-color: #171818;
     padding: 2.5rem;
 
 
@@ -12,7 +12,7 @@
 
     font-family: Audiowide, sans-serif;
     font-size: 4rem;
-    color: #60a5fa; 
+    color: #00f0ff; 
     text-align: center;
     margin-top: 2rem; 
     margin-bottom: 1rem; 
@@ -22,14 +22,14 @@
 p {
     font-family: Audiowide, sans-serif;
     font-size: 1.25rem;
-    color: #1f2937;
+    color: #e0e6f0;
 
 }
 .h2 {
 
     font-family: Audiowide, sans-serif;
     font-size: 2rem;
-    color: #60a5fa;
+    color: #00f0ff;
     text-align: center;
     margin-top: 2rem;
     margin-bottom: 1rem;
@@ -38,9 +38,28 @@ p {
 .summary {
     font-family: Audiowide, sans-serif;
     font-size: 1.5rem;
-    color: #60a5fa;
+    color: #00f0ff;
     text-align: center;
     margin-top: 2rem;
     margin-bottom: 1rem;
     font-weight: 600;
+}
+
+a img {
+    transform: scale(1);
+    transition: transform 0.3s ease-in-out;
+}
+
+a img:hover {
+    transform: scale(1.1);
+
+}
+
+a {
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+}
+
+a:hover {
+    transform: scale(1.1);
 }
