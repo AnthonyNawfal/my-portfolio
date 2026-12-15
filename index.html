@@ -10,16 +10,16 @@
 		<link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
 	</head>
 	<body class="body">
-		<nav class="sticky top-0 z-50 flex-wrap justify-center gap-4 md:gap-8 py-3 bg-black/70 backdrop-blur text-amber-300">
+		<nav class="sticky top-0 z-50 flex flex-wrap justify-center gap-4 md:gap-8 py-3 bg-black/70 backdrop-blur text-amber-300">
 			<a href="#about" class="hover:text-white transition">About Me</a>
 			<a href="#company" class="hover:text-white transition">About My Company</a>
 			<a href="#more-info" class="hover:text-white transition">More Information</a>
 		</nav>
-		<h1 class="h1">Hi my name is Anthony!</h1>
-		<p>I'm a 15 year old student who loves learning new things and having fun.</p>
-        <h2 class="h2" id="about">About Me</h2>
-        <p class="mb-6">I like to play video games like Valorant, Chess, and Rise of Nations a lot. And I also like to do a lot of things outside of school for my own personal study. I only really got into coding for around the past 2 months, but i've been surrounded by it for a while now. I did Robotics at Doral Academy for a while, until I had to leave Florida entirely and move. But, I'm still interested in enginnering and computer science, trying to learn as best as I can. This website was inspired by edwrdq.com made by my good friend and buisness partner Edward Quintero.</p>
-        <div class="flex flex-col md:flex-rowjustify-between items-center gap-4 mt-2">
+		<h1 class="h1 reveal">Hi my name is Anthony!</h1>
+		<p class="reveal">I'm a 15 year old student who loves learning new things and having fun.</p>
+        <h2 class="h2 reveal" id="about">About Me</h2>
+        <p class="mb-6 reveal">I like to play video games like Valorant, Chess, and Rise of Nations a lot. And I also like to do a lot of things outside of school for my own personal study. I only really got into coding for around the past 2 months, but i've been surrounded by it for a while now. I did Robotics at Doral Academy for a while, until I had to leave Florida entirely and move. But, I'm still interested in enginnering and computer science, trying to learn as best as I can. This website was inspired by edwrdq.com made by my good friend and buisness partner Edward Quintero.</p>
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 mt-2 reveal">
 				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcj7mGMh-k2aFxN3w5nBJOGHyQ-H2e1FsuRWlAHdkhsQ&s=10" alt="Rise of Nations Logo" class="w-64 rounded-lg shadow-lg">
 			<a href="https://tracker.gg/valorant/profile/riot/CitrusDevourer%2361356/overview?platform=pc&playlist=competitive&season=d816f426-48ea-f052-117f-9697a155b319" target="_blank" rel="noopener noreferrer">
 				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz4g2dbt_XGwUrRMGNwqzXWKTCzmS_lXIvgQEPppyn4A&s=10" alt="Valorant Logo" class="w-64 rounded-lg shadow-lg">
@@ -28,9 +28,9 @@
 				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThAjc_J0UBlgqTmIZb0Is4NwY3QPTUUXApyMKu64iwJQ&s=10" alt="Chess Logo" class="w-64 rounded-lg shadow-lg">
 			</a>
 		</div>
-		<h2 class="h2">Skills: Coding, Trading, STEM, Robotics, Engineering, Advertising</h2>
-		<h2 class="h2" id="company">About My Company</h2>
-		<div class="flex flex-col md:flex-row items-center justify-between gap-8 mt-6">
+		<h2 class="h2 reveal">Skills: Coding, Trading, STEM, Robotics, Engineering, Advertising</h2>
+		<h2 class="h2 reveal" id="company">About My Company</h2>
+		<div class="flex flex-col md:flex-row items-center justify-between gap-8 mt-6 reveal">
 			<p class="w-full md:w-1/2 text-left">
 				Welcome to Indicator IQ, a company I co-founded with my best friend. IndicatorIQ is a quantitative signal terminal. It combines three backtested strategies, live order-flow imbalance (OFI), and iceberg absorption zones from L3 order-book depth into one verdict per ticker: GO, NO-GO, or NEUTRAL, with a numeric confidence score. Every input is shown with its source and as-of timestamp. Success: a trader can read the call in under a second, see why with one click, and trust it because the receipts, costs, and limits are visible.We are a team of passionate individuals dedicated to creating innovative solutions.
 			</p>
@@ -38,19 +38,19 @@
 			<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQydltACNUltBSoW6SlE8eTXgx76w276S-yuKe5XILN6g&s=10" alt="Github" class="w-64 rounded-lg shadow-lg">
 			</a>	
 		</div>
-		<h2 class="h2" id="more-info">More Information</h2>
+		<h2 class="h2 reveal" id="more-info">More Information</h2>
 		<details>
-			<summary class="summary">Art Journey</summary>
-			<p>My art journey has been a continuous exploration of creativity and self-expression. I have experimented with various mediums and styles, always seeking to push the boundaries of my artistic abilities.</p>
+			<summary class="summary reveal">Art Journey</summary>
+			<p class="reveal">My art journey has been a continuous exploration of creativity and self-expression. I have experimented with various mediums and styles, always seeking to push the boundaries of my artistic abilities.</p>
 			<a href="art.html" target="_self">
-				<p class="text-amber-300 mt-4">read more about my art journey here.</p>
+				<p class="text-amber-300 mt-4 reveal">read more about my art journey here.</p>
 			</a>
 		</details>
 		<details>
-			<summary class="summary">Music</summary>
-			<div id="now-playing" class="flex items-center gap-4 mt-4">
+			<summary class="summary reveal">Music</summary>
+			<div id="now-playing" class="flex items-center gap-4 mt-4 reveal">
 				<img id="album-art" alt="Album art" class="w-20 rounded-lg shadow-lg">
-				<div>
+				<div class="reveal">
 					<p id="song" class="font-bold"></p>
 					<p id="artist" class="text-sm"></p>
 				</div>
@@ -58,12 +58,12 @@
 				<p id="now-playing-label" class="text-amber-300">Now Playing</p>
 				</div>
 			</div>
-			<p class="mt-8">Music wasn't really a significant part of my life, until I met a few people in Doral that changed my view about the subject.</p>
+			<p class="mt-8 reveal">Music wasn't really a significant part of my life, until I met a few people in Doral that changed my view about the subject.</p>
 			<a href="music.html" target="_self">
-					<p class="text-amber-300 mt-4">read more about my music life here.</p>
+					<p class="text-amber-300 mt-4 reveal">read more about my music life here.</p>
 				</a>
 		</details>
-		<footer class="flex flex-col md:flex-rowitems-center justify-between gap-2 mt-12 pt-6 border-t border-amber-900 text-sm text-amber-300">
+		<footer class="flex flex-col md:flex-row items-center justify-between gap-2 mt-12 pt-6 border-t border-amber-900 text-sm text-amber-300 reveal">
 			<p>
 				<a href="https://www.edwrdq.com" target="_blank" rel="noopener noreferrer">Visit edwrdq.com</a>
 			</p>
@@ -78,5 +78,6 @@
 			↑
 		</a>
 		<script src="listening.js"></script>
+		<script src="main.js"></script>
 	</body>
 </html>
