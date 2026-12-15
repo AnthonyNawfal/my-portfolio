@@ -31,3 +31,13 @@ async function updateNowPlaying() {
 
 updateNowPlaying();
 setInterval(updateNowPlaying, 5000);
+
+const backToTop = document.querySelector("#back-to-top");
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        backToTop.classList.remove("hidden");
+    } else {
+        backToTop.classList.add("hidden");
+    }
+
+});
