@@ -4,7 +4,7 @@ const api_url = `https://api.lanyard.rest/v1/users/${discord_id}`;
 const albumArt = document.querySelector("#album-art");
 const songEl = document.querySelector("#song");
 const artistEl = document.querySelector("#artist");
-const nowPlayingLabel = document.querySelector("#now-platying-label");
+const nowPlayingLabel = document.querySelector("#now-playing-label");
 
 async function updateNowPlaying() {
     try{
