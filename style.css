@@ -89,3 +89,15 @@ html {
         transition: none;
     }
 }
+.typing {
+    min-height: 1.2em;
+}
+.typing::after {
+    content:"|";
+    animation: blink 1s step(1) infinite;
+}
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}

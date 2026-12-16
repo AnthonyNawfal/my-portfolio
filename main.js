@@ -12,3 +12,20 @@ const observer = new IntersectionObserver(function (entries) {
 revealEls.forEach(function (el) {
     observer.observe(el);
 });
+
+const typingEl = document.querySelector("#typing");
+
+if (typingEl) {
+    const fullText = typingEl.textContent;
+    typingEl.textContent = "";
+    let index = 0;
+
+    const typer = setInterval(function () {
+        index++;
+        typingEl.textContent = fullText.slice(0, index);
+
+        if (index === fullText.length) {
+            clearInterval(typer);
+        } 
+    }, 100);
+}
