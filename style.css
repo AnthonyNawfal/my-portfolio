@@ -94,7 +94,7 @@ html {
 }
 .typing::after {
     content:"|";
-    animation: blink 1s step(1) infinite;
+    animation: blink 1s steps(1) infinite;
 }
 @keyframes blink {
     50% {
