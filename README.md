@@ -10,6 +10,8 @@ Hello, my name is Anthony Nawfal, and this marks my first time EVER using HTML o
 
 I just wanted to learn JavaScript and website creation, and this was the perfect project to complete that task. Also it was the tutorial project Phantom gave us so that helps too.
 
+I feel like I could've added more to the webstie and make it look nicer, but honestly I was getting tired with this project and wanted to start something else already. I think that the project served its purpose already and I feel semi-confident in my Website Creation skills.
+
 ## Content
 
 **Live Discord and Spotify Status**
