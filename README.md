@@ -2,16 +2,37 @@
 
 Hello, my name is Anthony Nawfal, and this marks my first time EVER using HTML or CSS.
 
-I made this website to talk about some of the stuff I've been doing, including but not limited to: what games I'm currently playing, what projects I'm currently working on, and generally where I am in life right now.
+ ### Project Here:
 
-I plan to continue working on this project and updating it whenever I can, but this is all I have for now.
+![Screenshot of my Portfolio Website](images/Screenshot.png)
 
-**Links:**
+[live site](https://anthonynawfal.github.io/my-portfolio/)
+
+## Purpose of Website
+
+I just wanted to learn JavaScript and website creation, and this was the perfect project to complete that task. Also it was the tutorial project Phantom gave us so that helps too.
+
+## Content
+- Live Discord and Spotify Status
+- Navigation Bar
+- Back to the Top button
+- Typewriter and scrolling effect
+
+## How to Run Locally 
+- Download or Copy the code yourself
+- Make sure to Have the Live Server Extension
+- Right click index.html in your own vs code and click run live server
+
+### Side note
+
+*If you want to change the code to show your own live discord and listening status you must join the Lanyard Discord server and link it through Javascript (at least for this code)*
+
+## Links:
 
 - Indicator IQ: N/A
-- LinkedIn: N/A
-- Trading Portfolio: N/A
+- LinkedIn: not 16 yet
+- Trading Portfolio: gatekeeping
 
-**Credits:**
+## Credits:
 
-- Images used on the site are linked in `index.html`
+- edwrdq.com
